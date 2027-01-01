@@ -74,6 +74,16 @@ header .bar{max-width:1240px;margin:auto;padding:8px clamp(18px,4vw,40px);displa
 </dl></div>
 
 <style>
+.film{background:var(--gold)}.film .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:32px clamp(32px,8vw,120px);align-items:center;max-width:1040px}
+.film .c{display:grid;gap:18px}.film video{display:block;width:100%;aspect-ratio:9/16;border-radius:20px;background:#0d2420}
+@media(max-width:760px){.film .in{grid-template-columns:minmax(0,1fr)}.film video{max-width:340px;margin:auto}}
+</style>
+<section class="film" id="film"><div class="in">
+<div class="c"><h2>The village is calling</h2><p>Watch the festival film: the road to Brum Tar, the games, the food and the people who made it happen.</p><p>Theme song by Ananta Chettri, lyrics by KD Kafle.</p></div>
+<video controls playsinline preload="none" poster="img/film-poster.webp" aria-label="Brum Dai Festival film, 1 minute 16 seconds"><source src="brum-dai-film.mp4" type="video/mp4"><a href="brum-dai-film.mp4">Watch the festival film</a></video>
+</div></section>
+
+<style>
 .story{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
 .story .c{display:grid;gap:18px}.story img{border-radius:20px;aspect-ratio:5/4}
 figure{margin:0}figcaption{font-size:15px;margin-top:8px;color:#5b4b80}

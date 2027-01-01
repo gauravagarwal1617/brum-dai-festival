@@ -88,7 +88,6 @@ header .bar{max-width:1240px;margin:auto;padding:8px clamp(18px,4vw,40px);displa
 .story .c{display:grid;gap:18px}.story img{border-radius:20px;aspect-ratio:5/4}
 figure{margin:0}figcaption{font-size:15px;margin-top:8px;color:#5b4b80}
 .dai{border-top:3px solid var(--gold);border-bottom:3px solid var(--gold);padding:18px 0;display:grid;gap:6px}
-.house b{font:800 clamp(64px,9vw,104px)/.9 "Baloo 2",sans-serif;color:var(--red);display:block}
 @media(max-width:860px){.story{grid-template-columns:minmax(0,1fr)}}
 .rules{display:grid;gap:30px}.rules ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 32px}
 .rules li{border-top:4px solid var(--green);padding-top:14px}.rules h3{margin-bottom:6px;font-size:22px}
@@ -105,9 +104,24 @@ figure{margin:0}figcaption{font-size:15px;margin-top:8px;color:#5b4b80}
 <h2>Rooted in the land. Raised by the community.</h2>
 <div class="dai"><h3>What is Dai?</h3><p>Dai is the traditional practice of threshing harvested paddy to separate the grain from the stalks. More than a farming practice, it is an expression of gratitude to nature, a celebration of the harvest, and a way of strengthening community bonds passed down through generations.</p></div>
 <p>The people of Neya–Brum came together with a simple yet powerful idea: revive the age-old Dai tradition, celebrate farming life and show the strength of community participation.</p>
-<p class="house"><b>28</b>households began this festival under the banner of Surya Jyoti Samaj, Brum. It has grown with support from Neya, Mangzing, Sripatam and neighbouring villages.</p>
-<p>It is organised by the people, for the people, without professional event management or a pandal: a celebration of heritage, rural self-reliance, and unity beyond caste, creed and culture.</p>
+<p>It is a celebration of heritage, rural self-reliance, and unity beyond caste, creed and culture.</p>
 </div></div></section>
+
+<style>
+.making{background:var(--ink);color:#fff}.making .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:36px clamp(32px,8vw,110px);align-items:center;max-width:1120px}
+.making .c{display:grid;gap:18px}.making h3,.making b{color:var(--gold)}.making b{font:800 clamp(64px,9vw,104px)/.9 "Baloo 2",sans-serif;display:block}
+.making video{display:block;width:100%;aspect-ratio:9/16;border-radius:20px;background:#0d2420}.making .end{font:700 24px/1.25 "Baloo 2",sans-serif;text-wrap:balance}
+@media(max-width:760px){.making .in{grid-template-columns:minmax(0,1fr)}.making video{max-width:340px;margin:auto}}
+.why{padding-top:clamp(52px,8vw,92px)!important}
+</style>
+<section class="making" id="making"><div class="in">
+<div class="c"><div><h2>The making of Brum Dai Festival</h2><h3 style="margin-top:8px">By the people, for the people</h3></div>
+<p><b>28</b>households under the banner of Surya Jyoti Samaj, Brum, began this as a humble initiative. It has grown into a collective celebration, bringing together the communities of Neya, Brum, Mangzing, Sripatam and adjoining villages.</p>
+<p>Without any professional event management, the villagers are contributing their time, resources, skills and collective efforts to make this unique festival a reality.</p>
+<p>Rooted in the spirit of Vocal for Local, Connect to Earth and Conservation of Heritage, the Brum Dai Festival is a beautiful example of community ownership, rural unity and self-reliance.</p>
+<p class="end">Not just a festival, but a celebration of what a united community can achieve.</p></div>
+<video controls playsinline preload="none" poster="img/making-poster.webp" aria-label="The making of Brum Dai Festival, 1 minute 29 seconds"><source src="brum-dai-making.mp4" type="video/mp4"><a href="brum-dai-making.mp4">Watch the making of the festival</a></video>
+</div></section>
 
 <section><div class="in rules why"><h2>Why it matters</h2><ul>
 <li><h3>Honours our heritage</h3><p>Respects our farming roots and ancestral wisdom.</p></li>
@@ -275,6 +289,10 @@ const menu = $("menu"), setMenu = o => {menu.classList.toggle("open",o);$("mbtn"
 $("mbtn").onclick = () => setMenu(!menu.classList.contains("open"));
 menu.onclick = e => {if(e.target.closest("a"))setMenu(false)};
 addEventListener("keydown",e=>{if(e.key==="Escape")setMenu(false)});
+
+// Playing one film pauses the other
+const films = [...document.querySelectorAll("video")];
+films.forEach(v=>v.addEventListener("play",()=>films.forEach(o=>o!==v&&o.pause())));
 
 const f = $("f");
 const digits = v => v.replace(/\D/g,"").replace(/^(91|0)(?=\d{10}$)/,"");

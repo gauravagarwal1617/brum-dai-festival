@@ -258,6 +258,25 @@ figure{margin:0}figcaption{font-size:15px;margin-top:8px;color:#5b4b80}
 </div></section>
 
 <style>
+.aid{background:var(--gold)}.aid .in{display:grid;gap:36px}.aid article{display:grid;gap:14px;align-content:start}
+.aid button{display:block;width:100%;border:0;padding:0;background:none;border-radius:16px;overflow:hidden;cursor:zoom-in}.aid img{height:auto}
+.aid .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 28px}
+.aid ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 22px;font:700 20px/1.3 "Baloo 2",sans-serif}
+@media(max-width:700px){.aid .two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="aid" id="farmers"><div class="in">
+<div><h2>Empowering our farmers</h2><p style="margin-top:12px">Support for farmers at the festival, 6–7 January 2027, in line with the vision of Hon’ble Chief Minister Shri Prem Singh Tamang (Golay) to revive Sikkim’s agricultural sector and promote rural entrepreneurship.</p></div>
+<article><button type="button" aria-label="Enlarge the loan sanction poster"><img loading="lazy" src="img/farmers/loans.webp" width="1280" height="527" alt="Development through credit link: instant loan sanction for farming, with the Agriculture, Horticulture and AH&amp;VS Department"></button>
+<h3>Instant loan sanction</h3><p>A special initiative with the Agriculture, Horticulture and AH&amp;VS Department to facilitate instant loan sanctions for agriculture, horticulture and livestock farming:</p>
+<ul><li>Ginger</li><li>Poultry</li><li>Dairy</li><li>Piggery</li><li>Cherry pepper</li><li>Cardamom</li><li>Orange</li><li>Avocado</li><li>Potato</li><li>Banana</li><li>Supari</li></ul></article>
+<div class="two">
+<article><button type="button" aria-label="Enlarge the farmers training poster"><img loading="lazy" src="img/farmers/training.webp" width="1000" height="1000" alt="Agriculture and Horticulture Department, Yangang: technical and farmers training, counselling support"></button>
+<h3>Training and counselling</h3><p>Technical and farmers’ training and counselling support from the Agriculture / Horticulture Department, Yangang.</p></article>
+<article><button type="button" aria-label="Enlarge the thank you to Sikkim Milk Union"><img loading="lazy" src="img/farmers/milk-union.webp" width="1000" height="1000" alt="Thanking Sikkim Milk Union for distribution of milk cans to the milk producers of Neya–Brum"></button>
+<h3>Thank you, Sikkim Milk Union</h3><p>Heartfelt thanks for distributing milk cans to the milk producers of Neya–Brum during the festival, supporting local farmers and strengthening the rural economy.</p></article>
+</div></div></section>
+
+<style>
 .food{background:var(--ink);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 .food>img{height:100%;min-height:320px}.food .t{padding:clamp(48px,7vw,88px) clamp(18px,4vw,56px);display:grid;gap:20px}
 .food ul{list-style:none;margin:0;padding:0;columns:2;column-gap:28px;font:700 20px/1.25 "Baloo 2",sans-serif}
@@ -464,7 +483,7 @@ for(const [row,prev,next] of [[cards,"nprev","nnext"],[clips,"vprev","vnext"]]){
   $(prev).onclick = () => slide(-1); $(next).onclick = () => slide(1);
   row.addEventListener("keydown",e=>{if(e.target===row&&(e.key==="ArrowRight"||e.key==="ArrowLeft")){e.preventDefault();slide(e.key==="ArrowRight"?1:-1)}});
 }
-for(const box of [strip,cards]) box.addEventListener("click",e=>{const i=e.target.closest("button")?.querySelector("img");if(!i)return;big.querySelector("img").src=i.src;big.querySelector("img").alt=i.alt;big.querySelector("p").textContent=i.alt;big.showModal()});
+for(const box of [strip,cards,$("farmers")]) box.addEventListener("click",e=>{const i=e.target.closest("button")?.querySelector("img");if(!i)return;big.querySelector("img").src=i.src;big.querySelector("img").alt=i.alt;big.querySelector("p").textContent=i.alt;big.showModal()});
 big.addEventListener("click",e=>{if(e.target===big||e.target.closest("button"))big.close()});
 
 const f = $("f");

@@ -107,6 +107,8 @@ figure{margin:0}figcaption{font-size:15px;margin-top:8px;color:#5b4b80}
 .why{padding-top:0}
 .vision{background:var(--green);color:#fff}.vision .in{display:grid;gap:36px}
 .vision .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px 56px;align-items:end}
+.lead{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 40px}.lead figure{display:flex;align-items:center;gap:22px}.lead img{flex:none;width:clamp(104px,14vw,168px);height:auto;aspect-ratio:1;border-radius:50%;border:4px solid var(--gold)}.lead figcaption{color:#fff;margin:0;font-size:16px}.lead b{display:block;font:700 22px/1.2 "Baloo 2",sans-serif;color:var(--gold);margin:3px 0 4px}
+@media(max-width:760px){.lead{grid-template-columns:minmax(0,1fr)}.lead figure{gap:16px}}
 .three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 40px}.three h3{color:var(--gold);margin-bottom:6px}
 @media(max-width:760px){.three,.vision .top{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -225,7 +227,11 @@ figure{margin:0}figcaption{font-size:15px;margin-top:8px;color:#5b4b80}
 
 <section class="vision"><div class="in">
 <div class="top"><h2>Vocal for Local. Connect to Earth.</h2>
-<p>Inspired by the vision of Hon’ble Chief Minister Shri Prem Singh Tamang (Golay), and under the patronage of Hon’ble Area MLA cum Deputy Speaker Smt. Raj Kumari Thapa, the festival seeks to revive traditional agriculture, preserve our heritage and empower village economies.</p></div>
+<p>The festival seeks to revive traditional agriculture, preserve our heritage and empower village economies.</p></div>
+<div class="lead">
+<figure><img loading="lazy" src="img/chief-minister.webp" width="420" height="420" alt="Shri Prem Singh Tamang (Golay)"><figcaption>Inspired by the vision of<b>Shri Prem Singh Tamang (Golay)</b>Hon’ble Chief Minister of Sikkim</figcaption></figure>
+<figure><img loading="lazy" src="img/deputy-speaker.webp" width="420" height="420" alt="Smt. Raj Kumari Thapa"><figcaption>Under the patronage of<b>Smt. Raj Kumari Thapa</b>Hon’ble Area MLA cum Deputy Speaker</figcaption></figure>
+</div>
 <div class="three">
 <div><h3>Preserve heritage</h3><p>Pass on traditional knowledge and cultural practices to the next generation.</p></div>
 <div><h3>Support local</h3><p>Celebrate local produce, traditional artisans and rural entrepreneurship.</p></div>

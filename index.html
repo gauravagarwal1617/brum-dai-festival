@@ -290,7 +290,7 @@ fieldset{border:0;margin:0;padding:0}.chips{display:flex;flex-wrap:wrap;gap:10px
 </style>
 <section class="reg" id="register"><div class="in">
 <div class="side"><h2>Join the village games</h2>
-<p>Fill in the form and we’ll turn it into a ready message for the Sports Committee, who handle game rules and registration.</p>
+<p>Fill in the form to send your details to the Sports Committee, who handle game rules and registration.</p>
 <p>Your place is confirmed only when the committee replies. You can also register on the spot at Brum Tar, or call them:</p>
 <div class="phones"><a href="tel:+917432090267">+91 74320 90267</a><a href="tel:+919593889591">+91 95938 89591</a><a href="tel:+917602359975">+91 76023 59975</a></div></div>
 <div class="card">
@@ -303,7 +303,7 @@ fieldset{border:0;margin:0;padding:0}.chips{display:flex;flex-wrap:wrap;gap:10px
 <fieldset class="w"><legend>Which day can you come?</legend><div class="chips"><label><input type="radio" name="day" id="day-b" value="Both days" checked>Both days</label><label><input type="radio" name="day" id="day-6" value="6 January">6 January</label><label><input type="radio" name="day" id="day-7" value="7 January">7 January</label></div></fieldset>
 <div class="w"><label for="people">How many players?</label><input id="people" name="people" type="number" inputmode="numeric" min="1" max="50" value="1"><span class="err" id="e-people"></span><small>For team games, count everyone in your team.</small></div>
 <div class="w"><label for="note">Anything to ask or add? (optional)</label><textarea id="note" name="note" rows="3" maxlength="400"></textarea></div>
-<div class="w"><button class="btn go" id="sub" type="submit">Prepare my registration</button></div>
+<div class="w"><button class="btn go" id="sub" type="submit">Send my registration</button><small>Your details are used only to organise the games.</small></div>
 </form>
 <div id="done" hidden tabindex="-1">
 <h3 id="dh"></h3><p id="dp"></p><p id="msg"></p>
@@ -367,10 +367,9 @@ footer img{width:110px;height:110px;border-radius:50%}footer b{font:800 26px/1.1
 
 <script>
 {
-// To collect entries automatically on your own hosting, put the address of an
-// endpoint that accepts a JSON POST here. While empty, the form prepares a
-// message that the visitor sends to the Sports Committee.
-const FORM_ENDPOINT = "";
+// Registrations are saved to the festival's private Google Sheet. If that
+// fails, the visitor can send the same details on WhatsApp instead.
+const FORM_ENDPOINT = "https://script.google.com/macros/s/AKfycbzZWOWsg9Y-rDTt2nnYg1VL_R6GXF60AdSISrFttSKNqb9oQBh71G_19yzoC3yVk9KYrA/exec";
 const GAMES = [
   ["Pittu","Seven stones. 5–6 players per team, best of 3 rounds"],
   ["Laatha Batney","Straw rope making. 2 players per team, longest rope wins"],
@@ -438,11 +437,11 @@ f.addEventListener("input",()=>{if(tried)show(check(read()))});
 
 const text = d => `Brum Dai Festival 2027: games registration\n\nName: ${d.name}\nMobile: +91 ${d.phone.slice(0,5)} ${d.phone.slice(5)}\nVillage or town: ${d.village}\nAge group: ${d.age}\nGames: ${d.games.join(", ")}\nDay: ${d.day}\nPlayers: ${d.people}${d.note?"\nNote: "+d.note:""}\n\nPlease confirm my place and share the rules and timings.`;
 
-const finish = (d,sent,failed) => {
-  $("dh").textContent = sent ? "Your details were sent" : "Your message is ready. Now send it.";
-  $("dp").textContent = sent ? "The Sports Committee still has to confirm your place." : (failed?"We could not send it online. ":"")+"Nothing has been sent yet. Choose a Sports Committee number to open WhatsApp with this message filled in. If it isn’t on WhatsApp, copy the message or call.";
-  $("msg").textContent = text(d);
-  $("send").hidden = sent;
+const finish = (d,sent,failed,no) => {
+  $("dh").textContent = sent ? "Registration received"+(no?": number "+no:"") : "Your message is ready. Now send it.";
+  $("dp").textContent = sent ? "Thank you, "+d.name+". The Sports Committee will contact you on +91 "+d.phone.slice(0,5)+" "+d.phone.slice(5)+" to confirm your place. Take a screenshot to keep this number." : (failed?"We could not send it online. ":"")+"Nothing has been sent yet. Choose a Sports Committee number to open WhatsApp with this message filled in. If it isn’t on WhatsApp, copy the message or call.";
+  $("msg").textContent = sent ? text(d).replace(/\n\nPlease confirm[^]*$/,"") : text(d);
+  $("send").hidden = sent; $("copy").hidden = sent; $("edit").textContent = sent ? "Register someone else" : "Edit details";
   $("send").innerHTML = PHONES.map((p,i)=>`<a class="btn ${i?"":"go"}" target="_blank" rel="noopener" href="https://wa.me/91${p.replace(" ","")}?text=${encodeURIComponent(text(d))}">WhatsApp +91 ${p}</a>`).join("");
   f.hidden = true; $("done").hidden = false; $("done").focus({preventScroll:true}); $("register").querySelector(".card").scrollIntoView({block:"start"});
   if(sent){f.reset();tried=false}
@@ -453,10 +452,14 @@ f.addEventListener("submit",async e=>{
   const bad = Object.keys(errs).find(k=>errs[k]);
   if(bad){(bad==="games"?$("game-0"):$(bad)).focus();return}
   if(!FORM_ENDPOINT) return finish(d,false);
-  $("sub").disabled = true;
-  let ok = false;
-  try{ok=(await fetch(FORM_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(d)})).ok}catch{}
-  $("sub").disabled = false; finish(d,ok,!ok);
+  $("sub").disabled = true; $("sub").textContent = "Sending…";
+  let out = {};
+  const stop = new AbortController(), timer = setTimeout(()=>stop.abort(),25000);
+  // text/plain keeps this a simple request, which Google's script service needs
+  try{out=await (await fetch(FORM_ENDPOINT,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(d),signal:stop.signal})).json()}catch{}
+  clearTimeout(timer);
+  $("sub").disabled = false; $("sub").textContent = "Send my registration";
+  finish(d,out.ok===true,out.ok!==true,out.no);
 });
 $("edit").onclick = () => {$("done").hidden=true;f.hidden=false;$("name").focus()};
 $("copy").onclick = async () => {

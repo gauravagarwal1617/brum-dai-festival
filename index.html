@@ -80,6 +80,10 @@ figure{margin:0}figcaption{font-size:15px;margin-top:8px;color:#5b4b80}
 .dai{border-top:3px solid var(--gold);border-bottom:3px solid var(--gold);padding:18px 0;display:grid;gap:6px}
 .house b{font:800 clamp(64px,9vw,104px)/.9 "Baloo 2",sans-serif;color:var(--red);display:block}
 @media(max-width:860px){.story{grid-template-columns:minmax(0,1fr)}}
+.rules{display:grid;gap:30px}.rules ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 32px}
+.rules li{border-top:4px solid var(--green);padding-top:14px}.rules h3{margin-bottom:6px;font-size:22px}
+@media(max-width:900px){.rules ul{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.rules ul{grid-template-columns:minmax(0,1fr)}}
+.why{padding-top:0}
 .vision{background:var(--green);color:#fff}.vision .in{display:grid;gap:36px}
 .vision .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px 56px;align-items:end}
 .three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 40px}.three h3{color:var(--gold);margin-bottom:6px}
@@ -89,10 +93,17 @@ figure{margin:0}figcaption{font-size:15px;margin-top:8px;color:#5b4b80}
 <figure><img loading="lazy" src="img/preparation.webp" alt="A community member bundling harvested paddy stalks"><figcaption>Community preparations for the festival</figcaption></figure>
 <div class="c">
 <h2>Rooted in the land. Raised by the community.</h2>
-<div class="dai"><h3>What is Dai?</h3><p>Dai is the traditional practice of threshing harvested paddy to separate the grain from the stalks. It is a shared expression of gratitude to nature, hard work, abundance and community unity.</p></div>
+<div class="dai"><h3>What is Dai?</h3><p>Dai is the traditional practice of threshing harvested paddy to separate the grain from the stalks. More than a farming practice, it is an expression of gratitude to nature, a celebration of the harvest, and a way of strengthening community bonds passed down through generations.</p></div>
+<p>The people of Neya–Brum came together with a simple yet powerful idea: revive the age-old Dai tradition, celebrate farming life and show the strength of community participation.</p>
 <p class="house"><b>28</b>households began this festival under the banner of Surya Jyoti Samaj, Brum. It has grown with support from Neya, Mangzing, Sripatam and neighbouring villages.</p>
 <p>It is organised by the people, for the people, without professional event management or a pandal: a celebration of heritage, rural self-reliance, and unity beyond caste, creed and culture.</p>
 </div></div></section>
+
+<section><div class="in rules why"><h2>Why it matters</h2><ul>
+<li><h3>Honours our heritage</h3><p>Respects our farming roots and ancestral wisdom.</p></li>
+<li><h3>Celebrates abundance</h3><p>Shares the joy of a good harvest.</p></li>
+<li><h3>Brings us together</h3><p>Promotes collective work, unity and sharing.</p></li>
+<li><h3>Connects the young</h3><p>Links a new generation with rural life and traditional knowledge.</p></li></ul></div></section>
 
 <section class="vision"><div class="in">
 <div class="top"><h2>Vocal for Local. Connect to Earth.</h2>
@@ -117,7 +128,7 @@ figure{margin:0}figcaption{font-size:15px;margin-top:8px;color:#5b4b80}
 <article><img loading="lazy" src="img/dance.webp" alt="Illustration of dancers in traditional clothing"><h3>Music and dance</h3><p>Enjoy the rhythm of our hills, traditional dance and community celebrations.</p></article>
 <article><img loading="lazy" src="img/games.webp" alt="Illustration of children playing on a bamboo swing"><h3>Games from our childhood</h3><p>Lingay Ping, Khoppi, Chungi, Toal, Chakka Chuli, Dice and Baas Chadne. <a href="#register">Ask to take part</a></p></article>
 </div>
-<div class="farm"><b>Top three</b><div><h3>Honouring our farmers</h3><p>Recognition for the top three paddy producers at the constituency level.</p></div></div>
+<div class="farm"><b>Top three</b><div><h3>Honouring our farmers</h3><p>Awards for the top three paddy producers at the constituency level.</p></div></div>
 </div></section>
 
 <style>
@@ -126,22 +137,20 @@ figure{margin:0}figcaption{font-size:15px;margin-top:8px;color:#5b4b80}
 .food ul{list-style:none;margin:0;padding:0;columns:2;column-gap:28px;font:700 20px/1.25 "Baloo 2",sans-serif}
 .food li{break-inside:avoid;padding:9px 0;border-bottom:1px solid #5b4493;color:var(--gold)}
 @media(max-width:860px){.food{grid-template-columns:minmax(0,1fr)}.food>img{min-height:0;height:auto;aspect-ratio:16/10}}@media(max-width:400px){.food ul{font-size:18px;column-gap:18px}}
-.rules{display:grid;gap:30px}.rules ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 32px}
-.rules li{border-top:4px solid var(--green);padding-top:14px}.rules h3{margin-bottom:6px;font-size:22px}
-@media(max-width:900px){.rules ul{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.rules ul{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="food" id="food">
 <img loading="lazy" src="img/food.webp" alt="Illustration of millet roti, oranges and curries beside a wood fire">
 <div class="t"><h2>Made with love. Made locally.</h2>
 <p>Traditional dishes cooked over wood fires with local ingredients. No packed food, no modern cuisines.</p>
-<ul><li>Kodo ko Roti</li><li>Dahi &amp; Mooi</li><li>Sekuwa</li><li>Bhutuni Masu</li><li>Dhero</li><li>Wachipa</li><li>Bumchipa</li><li>Local fruits &amp; vegetables</li><li>Suntala ko Juice</li><li>Traditional Chiya</li></ul>
-<p>And many more local delicacies.</p></div>
+<ul><li>Kodo ko Roti</li><li>Dahi &amp; Mooi</li><li>Sekuwa</li><li>Bhutuni Masu</li><li>Dhero</li><li>Wachipa</li><li>Bumchipa</li><li>Poleko Masu</li><li>Karchi Marchi</li><li>Dhakanay</li><li>Kheer</li><li>Bhueyko Makai</li><li>Local Thakali</li><li>Local fruits &amp; vegetables</li><li>Suntala ko Juice</li><li>Traditional Chiya</li></ul>
+<p>And many more local delicacies.</p>
+<div><h3>Traditional drinks</h3><p style="margin-top:6px">Tin Panay Rakshi, Bhati Jaar, Chhang, Tongba, Jhaneko Rakshi, Simbal ko Rakshi and Guras Wine.</p></div></div>
 </section>
 <section><div class="in rules"><h2>A simple, sustainable celebration</h2><ul>
 <li><h3>No single-use plastic</h3><p>Bring a reusable bottle or bag.</p></li>
 <li><h3>No packed foods</h3><p>Support local food and local producers.</p></li>
 <li><h3>Traditional cooking</h3><p>Enjoy the taste of wood-fired cuisine.</p></li>
-<li><h3>No packaged alcohol</h3><p>Respect festival rules and local traditions.</p></li></ul></div></section>
+<li><h3>No bottled or packed alcohol</h3><p>Respect festival rules and local traditions.</p></li></ul></div></section>
 
 <style>
 .reg{background:var(--gold)}.reg .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:36px clamp(28px,5vw,72px);align-items:start}
@@ -222,6 +231,15 @@ footer img{width:110px;height:110px;border-radius:50%}footer b{font:800 26px/1.1
 <div><h3>Nepali</h3><a href="tel:+918372838192">+91 83728 38192</a><a href="tel:+917864946944">+91 78649 46944</a></div>
 <div><h3>Hindi</h3><a href="tel:+917679290264">+91 76792 90264</a></div>
 <div><h3>English</h3><a href="tel:+919870334878">+91 98703 34878</a></div>
+</div></div></section>
+<style>
+.leaf{display:grid;gap:28px}.leaf .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}.leaf .two div{display:grid;gap:14px;justify-items:start}
+.leaf img{border:2px solid var(--line);border-radius:10px}
+@media(max-width:760px){.leaf .two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="leaflet"><div class="in leaf"><h2>Read the festival leaflet</h2><div class="two">
+<div><a target="_blank" rel="noopener" href="brum-dai-leaflet-nepali.pdf"><img loading="lazy" src="img/leaflet-nepali.webp" alt="Festival leaflet in Nepali"></a><a class="btn" lang="ne" target="_blank" rel="noopener" href="brum-dai-leaflet-nepali.pdf">नेपालीमा पढ्नुहोस् (PDF)</a></div>
+<div><a target="_blank" rel="noopener" href="brum-dai-leaflet-english.pdf"><img loading="lazy" src="img/leaflet-english.webp" alt="Festival leaflet in English"></a><a class="btn" target="_blank" rel="noopener" href="brum-dai-leaflet-english.pdf">Read in English (PDF)</a></div>
 </div></div></section>
 </main>
 

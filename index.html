@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Brum Dai Festival 2027</title>
+<meta name="claude:search" content="Website for the Brum Dai Festival, a community harvest festival on 6–7 January 2027 at Brum Tar, Neya, Yangang, Sikkim. Shows the story, programme, food, village games, route and visitor advice, with a games registration form that prepares a message for the Sports Committee. Bright paddy gold and deep purple with painted harvest scenes.">
+<meta name="description" content="Celebrate harvest, culture and community at Sikkim’s first-ever Brum Dai Festival. 6–7 January 2027, Brum Tar, Neya, Yangang.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="img/logo.webp">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Mukta:wght@400;600;700&display=swap">
+<style>
+:root{--gold:#f9bd25;--ink:#2a1458;--red:#cf2e14;--white:#fff;--green:#1d5a2c;--line:#d9d2e6}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;color-scheme:light;background:var(--white);color:var(--ink);font:17px/1.6 Mukta,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2",Mukta,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,6vw,64px);font-weight:800}h2{font-size:clamp(32px,4.4vw,48px);font-weight:800}h3{font-size:24px;font-weight:700}
+p{margin:0;max-width:62ch}img{display:block;width:100%;object-fit:cover}a{color:inherit}
+.in{max-width:1240px;margin:auto;padding:clamp(52px,8vw,92px) clamp(18px,4vw,40px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px;border:2px solid var(--ink);border-radius:999px;background:transparent;color:var(--ink);font:700 17px/1.2 Mukta,sans-serif;text-decoration:none;cursor:pointer;text-align:center}
+.btn:hover{background:var(--ink);color:#fff}.btn.go{background:var(--red);border-color:var(--red);color:#fff}.btn.go:hover{background:#a82210;border-color:#a82210}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+:focus-visible{outline:3px solid #2f6fe4;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:#fff}
+header .bar{max-width:1240px;margin:auto;padding:8px clamp(18px,4vw,40px);display:flex;align-items:center;gap:12px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;font:800 20px/1 "Baloo 2",sans-serif;text-decoration:none;margin-right:auto}
+.brand img{width:48px;height:48px;border-radius:50%}
+#menu{display:flex;gap:4px;align-items:center}
+#menu a{padding:11px 12px;text-decoration:none;font-weight:600}#menu a:hover{text-decoration:underline;text-underline-offset:5px}
+#menu a.btn{padding:10px 20px}#menu a.btn:hover{text-decoration:none}
+#mbtn{display:none}
+@media(max-width:860px){#mbtn{display:inline-flex;min-height:44px;padding:8px 18px}
+#menu{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;padding:8px 18px 20px;border-bottom:3px solid var(--gold)}
+#menu.open{display:flex}}
+</style>
+<header><div class="bar">
+<a class="brand" href="#home"><img src="img/logo.webp" alt="">Brum Dai Festival</a>
+<button class="btn" id="mbtn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+<nav id="menu"><a href="#story">Our story</a><a href="#experience">Experience</a><a href="#food">Food</a><a href="#visit">Plan your visit</a><a class="btn go" href="#register">Join the games</a></nav>
+</div></header>
+
+<main id="home">
+<style>
+.hero{background:var(--gold);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}
+.hero .t{padding:clamp(32px,5vw,72px) clamp(18px,4vw,56px) clamp(32px,5vw,72px) max(clamp(18px,4vw,40px),calc((100vw - 1160px)/2));display:flex;flex-direction:column;justify-content:center;gap:20px}
+.hero img{height:100%;min-height:560px;max-height:760px;object-position:70% 50%}
+.hero .when{font:700 22px/1.25 "Baloo 2",sans-serif}
+.facts{background:var(--ink);color:#fff}
+.facts dl{max-width:1240px;margin:auto;padding:24px clamp(18px,4vw,40px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:20px 32px;align-items:center}
+.facts dt{font-size:15px;color:#d8cbf2}.facts dd{margin:0;font:700 22px/1.2 "Baloo 2",sans-serif}
+.facts dd#count{color:var(--gold)}.facts .btn{border-color:#fff;color:#fff}.facts .btn:hover{background:#fff;color:var(--ink)}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.hero img{order:-1;min-height:0;height:38vh}.facts dl{grid-template-columns:repeat(2,minmax(0,1fr))}.facts .cal{grid-column:1/-1}.facts .cal .btn{width:100%}.facts .v{order:3;grid-column:1/-1}.facts .cal{order:4}}
+</style>
+<section class="hero">
+<div class="t">
+<p class="when">6–7 January 2027<br>Brum Tar, Neya, Yangang, Sikkim</p>
+<h1>Come home to your roots.</h1>
+<p>Celebrate harvest, culture and community at Sikkim’s first-ever Brum Dai Festival.</p>
+<div class="row"><a class="btn go" href="#register">Join the games</a><a class="btn" href="#visit">Plan your visit</a></div>
+</div>
+<img src="img/valley.webp" alt="Illustration of golden paddy terraces and wooden houses below snow peaks at sunrise">
+</section>
+<div class="facts"><dl>
+<div><dt>Dates</dt><dd>6–7 January 2027</dd></div>
+<div class="v"><dt>Venue</dt><dd>Brum Tar, Neya, Yangang</dd></div>
+<div><dt>Countdown</dt><dd id="count">6 January</dd></div>
+<div class="cal"><a class="btn" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Brum%20Dai%20Festival%202027&amp;dates=20270106/20270108&amp;location=Brum%20Tar%2C%20Neya%2C%20Yangang%2C%20Sikkim&amp;details=A%20celebration%20of%20harvest%2C%20culture%20and%20joy.%20Confirm%20timings%20with%20the%20organising%20committee.">Add to Google Calendar</a></div>
+</dl></div>
+
+<style>
+.story{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.story .c{display:grid;gap:18px}.story img{border-radius:20px;aspect-ratio:5/4}
+figure{margin:0}figcaption{font-size:15px;margin-top:8px;color:#5b4b80}
+.dai{border-top:3px solid var(--gold);border-bottom:3px solid var(--gold);padding:18px 0;display:grid;gap:6px}
+.house b{font:800 clamp(64px,9vw,104px)/.9 "Baloo 2",sans-serif;color:var(--red);display:block}
+@media(max-width:860px){.story{grid-template-columns:minmax(0,1fr)}}
+.vision{background:var(--green);color:#fff}.vision .in{display:grid;gap:36px}
+.vision .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px 56px;align-items:end}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 40px}.three h3{color:var(--gold);margin-bottom:6px}
+@media(max-width:760px){.three,.vision .top{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="story"><div class="in story">
+<figure><img loading="lazy" src="img/preparation.webp" alt="A community member bundling harvested paddy stalks"><figcaption>Community preparations for the festival</figcaption></figure>
+<div class="c">
+<h2>Rooted in the land. Raised by the community.</h2>
+<div class="dai"><h3>What is Dai?</h3><p>Dai is the traditional practice of threshing harvested paddy to separate the grain from the stalks. It is a shared expression of gratitude to nature, hard work, abundance and community unity.</p></div>
+<p class="house"><b>28</b>households began this festival under the banner of Surya Jyoti Samaj, Brum. It has grown with support from Neya, Mangzing, Sripatam and neighbouring villages.</p>
+<p>It is organised by the people, for the people, without professional event management or a pandal: a celebration of heritage, rural self-reliance, and unity beyond caste, creed and culture.</p>
+</div></div></section>
+
+<section class="vision"><div class="in">
+<div class="top"><h2>Vocal for Local. Connect to Earth.</h2>
+<p>Inspired by the vision of Hon’ble Chief Minister Shri Prem Singh Tamang (Golay), and under the patronage of Hon’ble Area MLA cum Deputy Speaker Smt. Raj Kumari Thapa, the festival seeks to revive traditional agriculture, preserve our heritage and empower village economies.</p></div>
+<div class="three">
+<div><h3>Preserve heritage</h3><p>Pass on traditional knowledge and cultural practices to the next generation.</p></div>
+<div><h3>Support local</h3><p>Celebrate local produce, traditional artisans and rural entrepreneurship.</p></div>
+<div><h3>Connect to earth</h3><p>Honour farmers, revive agriculture and reconnect with the land.</p></div>
+</div></div></section>
+
+<style>
+.exp{display:grid;gap:36px}.scenes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 28px}
+.scenes article{display:grid;gap:10px;align-content:start}.scenes img{border-radius:20px;aspect-ratio:16/9;margin-bottom:6px}.scenes .big{grid-column:1/-1}.scenes .big img{aspect-ratio:21/9;object-position:50% 40%}
+.farm{background:var(--gold);border-radius:20px;padding:clamp(24px,4vw,40px);display:flex;flex-wrap:wrap;align-items:center;gap:12px 32px}
+.farm b{font:800 clamp(44px,6vw,68px)/1 "Baloo 2",sans-serif}.farm div{flex:1 1 280px}
+@media(max-width:700px){.scenes{grid-template-columns:minmax(0,1fr)}.scenes .big img{aspect-ratio:16/10}}
+</style>
+<section id="experience"><div class="in exp">
+<div><h2>Two days. Countless memories.</h2><p style="margin-top:12px">Discover age-old traditions, meet the people who keep them alive, and feel the warmth of village life.</p></div>
+<div class="scenes">
+<article class="big"><img loading="lazy" src="img/dai.webp" alt="Illustration of villagers threshing paddy by hand"><h3>Live Dai demonstration</h3><p>Witness the traditional paddy threshing ritual and celebrate the farmers who sustain our communities.</p></article>
+<article><img loading="lazy" src="img/dance.webp" alt="Illustration of dancers in traditional clothing"><h3>Music and dance</h3><p>Enjoy the rhythm of our hills, traditional dance and community celebrations.</p></article>
+<article><img loading="lazy" src="img/games.webp" alt="Illustration of children playing on a bamboo swing"><h3>Games from our childhood</h3><p>Lingay Ping, Khoppi, Chungi, Toal, Chakka Chuli, Dice and Baas Chadne. <a href="#register">Ask to take part</a></p></article>
+</div>
+<div class="farm"><b>Top three</b><div><h3>Honouring our farmers</h3><p>Recognition for the top three paddy producers at the constituency level.</p></div></div>
+</div></section>
+
+<style>
+.food{background:var(--ink);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.food>img{height:100%;min-height:320px}.food .t{padding:clamp(48px,7vw,88px) clamp(18px,4vw,56px);display:grid;gap:20px}
+.food ul{list-style:none;margin:0;padding:0;columns:2;column-gap:28px;font:700 20px/1.25 "Baloo 2",sans-serif}
+.food li{break-inside:avoid;padding:9px 0;border-bottom:1px solid #5b4493;color:var(--gold)}
+@media(max-width:860px){.food{grid-template-columns:minmax(0,1fr)}.food>img{min-height:0;height:auto;aspect-ratio:16/10}}@media(max-width:400px){.food ul{font-size:18px;column-gap:18px}}
+.rules{display:grid;gap:30px}.rules ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 32px}
+.rules li{border-top:4px solid var(--green);padding-top:14px}.rules h3{margin-bottom:6px;font-size:22px}
+@media(max-width:900px){.rules ul{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.rules ul{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="food" id="food">
+<img loading="lazy" src="img/food.webp" alt="Illustration of millet roti, oranges and curries beside a wood fire">
+<div class="t"><h2>Made with love. Made locally.</h2>
+<p>Traditional dishes cooked over wood fires with local ingredients. No packed food, no modern cuisines.</p>
+<ul><li>Kodo ko Roti</li><li>Dahi &amp; Mooi</li><li>Sekuwa</li><li>Bhutuni Masu</li><li>Dhero</li><li>Wachipa</li><li>Bumchipa</li><li>Local fruits &amp; vegetables</li><li>Suntala ko Juice</li><li>Traditional Chiya</li></ul>
+<p>And many more local delicacies.</p></div>
+</section>
+<section><div class="in rules"><h2>A simple, sustainable celebration</h2><ul>
+<li><h3>No single-use plastic</h3><p>Bring a reusable bottle or bag.</p></li>
+<li><h3>No packed foods</h3><p>Support local food and local producers.</p></li>
+<li><h3>Traditional cooking</h3><p>Enjoy the taste of wood-fired cuisine.</p></li>
+<li><h3>No packaged alcohol</h3><p>Respect festival rules and local traditions.</p></li></ul></div></section>
+
+<style>
+.reg{background:var(--gold)}.reg .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:36px clamp(28px,5vw,72px);align-items:start}
+.reg .side{display:grid;gap:18px}.phones{display:grid;gap:4px;font:700 22px/1.3 "Baloo 2",sans-serif}.phones a{padding:8px 0}
+.card{background:#fff;border-radius:20px;padding:clamp(20px,3.5vw,38px)}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.w{grid-column:1/-1}
+label,legend{font-weight:700;display:block;margin-bottom:6px;padding:0}small{display:block;font-size:15px;color:#5b4b80;line-height:1.4;margin-top:5px}
+input:not([type=checkbox]):not([type=radio]),select,textarea{width:100%;min-height:50px;padding:10px 14px;border:2px solid #8d7fae;border-radius:10px;background:#fff;color:var(--ink);font:17px/1.4 Mukta,sans-serif}
+fieldset{border:0;margin:0;padding:0}.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips label{display:flex;align-items:center;gap:9px;min-height:46px;padding:8px 16px 8px 13px;border:2px solid #8d7fae;border-radius:999px;margin:0;font-weight:600;cursor:pointer}
+.chips label:has(:checked){background:var(--ink);border-color:var(--ink);color:#fff}.chips input{width:19px;height:19px;margin:0;accent-color:var(--gold)}
+.err{color:#b3200a;font-weight:600;font-size:15px;margin-top:5px;display:block}.err:empty{display:none}[aria-invalid=true]{border-color:#b3200a!important}
+#done{display:grid;gap:18px}[hidden]{display:none!important}
+#msg{white-space:pre-wrap;overflow-wrap:anywhere;background:#f3effa;border-radius:12px;padding:16px 18px;margin:0;font:16px/1.55 Mukta,sans-serif;max-width:none}
+.send{display:grid;gap:10px}
+@media(max-width:860px){.reg .in{grid-template-columns:minmax(0,1fr)}}@media(max-width:520px){form{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="reg" id="register"><div class="in">
+<div class="side"><h2>Join the village games</h2>
+<p>Fill in the form and we’ll turn it into a ready message for the Sports Committee, who handle game rules and registration.</p>
+<p>Your place is confirmed only when the committee replies. You can also call them:</p>
+<div class="phones"><a href="tel:+917432090267">+91 74320 90267</a><a href="tel:+919593889591">+91 95938 89591</a><a href="tel:+917602359975">+91 76023 59975</a></div></div>
+<div class="card">
+<form id="f" novalidate>
+<div><label for="name">Full name</label><input id="name" name="name" autocomplete="name" maxlength="80"><span class="err" id="e-name"></span></div>
+<div><label for="phone">Mobile number</label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="18"><span class="err" id="e-phone"></span></div>
+<div><label for="village">Village or town</label><input id="village" name="village" autocomplete="address-level2" maxlength="80"><span class="err" id="e-village"></span></div>
+<div><label for="age">Player’s age group</label><select id="age" name="age"><option value="">Choose one</option><option>Under 12</option><option>12 to 17</option><option>18 to 39</option><option>40 to 59</option><option>60 and above</option></select><span class="err" id="e-age"></span><small>For a child, give a parent’s mobile number.</small></div>
+<fieldset class="w" id="games" aria-describedby="e-games"><legend>Which games?</legend><div class="chips" id="glist"></div><span class="err" id="e-games"></span></fieldset>
+<fieldset class="w"><legend>Which day can you come?</legend><div class="chips"><label><input type="radio" name="day" id="day-b" value="Both days" checked>Both days</label><label><input type="radio" name="day" id="day-6" value="6 January">6 January</label><label><input type="radio" name="day" id="day-7" value="7 January">7 January</label></div></fieldset>
+<div class="w"><label for="people">How many players?</label><input id="people" name="people" type="number" inputmode="numeric" min="1" max="50" value="1"><span class="err" id="e-people"></span><small>Count everyone if you are entering as a group.</small></div>
+<div class="w"><label for="note">Anything to ask or add? (optional)</label><textarea id="note" name="note" rows="3" maxlength="400"></textarea></div>
+<div class="w"><button class="btn go" id="sub" type="submit">Prepare my registration</button></div>
+</form>
+<div id="done" hidden tabindex="-1">
+<h3 id="dh"></h3><p id="dp"></p><p id="msg"></p>
+<div class="send" id="send"></div>
+<div class="row"><button class="btn" id="copy" type="button">Copy message</button><button class="btn" id="edit" type="button">Edit details</button></div>
+</div></div></div></section>
+
+<style>
+.visit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}.visit .c{display:grid;gap:22px}.visit img{border-radius:20px;aspect-ratio:5/4}
+.route{list-style:none;margin:0;padding:0}.route li{position:relative;padding:0 0 18px 34px;font:700 20px/1.3 "Baloo 2",sans-serif}
+.route li::before{content:"";position:absolute;left:3px;top:5px;width:16px;height:16px;border-radius:50%;background:var(--ink)}
+.route li:not(:last-child)::after{content:"";position:absolute;left:9px;top:21px;bottom:-5px;width:4px;background:var(--ink)}
+.route li:last-child{color:var(--red);font-size:26px;padding-bottom:0}.route li:last-child::before{background:var(--red);top:8px}
+.faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 56px;border-top:3px solid var(--gold);padding-top:36px}.faq h3{margin-bottom:6px}
+@media(max-width:860px){.visit,.faq{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--ink);color:#fff}footer .in{display:flex;flex-wrap:wrap;gap:24px 36px;align-items:center;padding-block:48px}
+footer img{width:110px;height:110px;border-radius:50%}footer b{font:800 26px/1.1 "Baloo 2",sans-serif}footer .n{flex:1 1 300px;font-size:15px;color:#d8cbf2}
+</style>
+<section id="visit"><div class="in"><div class="visit">
+<div class="c"><h2>See you at Brum Tar</h2><p>Brum Tar, Neya, 15-Rangang-Yangang, Sikkim</p>
+<ol class="route"><li>Gangtok</li><li>Singtam</li><li>Yangang Bazar</li><li>Neya</li><li>Brum Tar</li></ol>
+<p>Follow the local road from Yangang Bazar towards Neya and Brum Tar. Confirm the final approach with local residents.</p>
+<div class="row"><a class="btn go" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Yangang%20Bazar%2C%20Sikkim%2C%20India">Map to Yangang Bazar</a></div></div>
+<img loading="lazy" src="img/road.webp" alt="Illustration of a road winding through green hills">
+</div>
+<div class="faq" style="margin-top:56px">
+<div><h3>What should I bring?</h3><p>Comfortable footwear for a rural setting, warm layers for January, a reusable water bottle and your enthusiasm for local culture.</p></div>
+<div><h3>What are the programme timings?</h3><p>Detailed timings are not published here yet. Please confirm them with the organising committee before you travel.</p></div>
+</div></div></section>
+</main>
+
+<footer><div class="in"><img loading="lazy" src="img/logo.webp" alt="Brum Dai Festival logo"><div><b>Brum Dai Festival</b><p>A celebration of harvest, culture and joy.<br>6–7 January 2027, Brum Tar, Neya, Yangang, Sikkim</p></div><p class="n">Painted scenes are illustrative; the preparation photo is from the festival campaign. Programme details are subject to organiser updates.</p></div></footer>
+
+<script>
+{
+// To collect entries automatically on your own hosting, put the address of an
+// endpoint that accepts a JSON POST here. While empty, the form prepares a
+// message that the visitor sends to the Sports Committee.
+const FORM_ENDPOINT = "";
+const GAMES = ["Lingay Ping","Khoppi","Chungi","Toal","Chakka Chuli","Dice","Baas Chadne"];
+const PHONES = ["74320 90267","95938 89591","76023 59975"];
+const $ = id => document.getElementById(id);
+
+$("glist").innerHTML = GAMES.map((g,i)=>`<label><input type="checkbox" name="games" id="game-${i}" value="${g}">${g}</label>`).join("");
+
+// Countdown by the calendar date in Sikkim (UTC+5:30)
+const day = Math.floor((Date.now()+19800000)/86400000), left = Date.UTC(2027,0,6)/86400000-day;
+$("count").textContent = left>1 ? left+" days to go" : left===1 ? "Tomorrow" : left===0 ? "Day one is today" : left===-1 ? "Day two is today" : "Thank you for coming";
+
+const menu = $("menu"), setMenu = o => {menu.classList.toggle("open",o);$("mbtn").setAttribute("aria-expanded",o);$("mbtn").textContent=o?"Close":"Menu"};
+$("mbtn").onclick = () => setMenu(!menu.classList.contains("open"));
+menu.onclick = e => {if(e.target.closest("a"))setMenu(false)};
+addEventListener("keydown",e=>{if(e.key==="Escape")setMenu(false)});
+
+const f = $("f");
+const digits = v => v.replace(/\D/g,"").replace(/^(91|0)(?=\d{10}$)/,"");
+const read = () => ({name:$("name").value.trim(),phone:digits($("phone").value),village:$("village").value.trim(),age:$("age").value,
+  games:[...f.querySelectorAll("[name=games]:checked")].map(x=>x.value),day:f.querySelector("[name=day]:checked").value,people:+$("people").value,note:$("note").value.trim()});
+const check = d => ({name:d.name?"":"Enter the player’s name.",phone:/^[6-9]\d{9}$/.test(d.phone)?"":"Enter a 10-digit Indian mobile number.",
+  village:d.village?"":"Enter your village or town.",age:d.age?"":"Choose an age group.",games:d.games.length?"":"Choose at least one game.",
+  people:Number.isInteger(d.people)&&d.people>0&&d.people<=50?"":"Enter a number from 1 to 50."});
+let tried = false;
+const show = errs => {for(const k in errs){$("e-"+k).textContent=errs[k];if(k!=="games"){$(k).setAttribute("aria-invalid",!!errs[k]);$(k).setAttribute("aria-describedby","e-"+k)}}};
+f.addEventListener("input",()=>{if(tried)show(check(read()))});
+
+const text = d => `Brum Dai Festival 2027: games registration\n\nName: ${d.name}\nMobile: +91 ${d.phone.slice(0,5)} ${d.phone.slice(5)}\nVillage or town: ${d.village}\nAge group: ${d.age}\nGames: ${d.games.join(", ")}\nDay: ${d.day}\nPlayers: ${d.people}${d.note?"\nNote: "+d.note:""}\n\nPlease confirm my place and share the rules and timings.`;
+
+const finish = (d,sent,failed) => {
+  $("dh").textContent = sent ? "Your details were sent" : "Your message is ready. Now send it.";
+  $("dp").textContent = sent ? "The Sports Committee still has to confirm your place." : (failed?"We could not send it online. ":"")+"Nothing has been sent yet. Choose a Sports Committee number to open WhatsApp with this message filled in. If it isn’t on WhatsApp, copy the message or call.";
+  $("msg").textContent = text(d);
+  $("send").hidden = sent;
+  $("send").innerHTML = PHONES.map((p,i)=>`<a class="btn ${i?"":"go"}" target="_blank" rel="noopener" href="https://wa.me/91${p.replace(" ","")}?text=${encodeURIComponent(text(d))}">WhatsApp +91 ${p}</a>`).join("");
+  f.hidden = true; $("done").hidden = false; $("done").focus({preventScroll:true}); $("register").querySelector(".card").scrollIntoView({block:"start"});
+  if(sent){f.reset();tried=false}
+};
+f.addEventListener("submit",async e=>{
+  e.preventDefault(); tried = true;
+  const d = read(), errs = check(d); show(errs);
+  const bad = Object.keys(errs).find(k=>errs[k]);
+  if(bad){(bad==="games"?$("game-0"):$(bad)).focus();return}
+  if(!FORM_ENDPOINT) return finish(d,false);
+  $("sub").disabled = true;
+  let ok = false;
+  try{ok=(await fetch(FORM_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(d)})).ok}catch{}
+  $("sub").disabled = false; finish(d,ok,!ok);
+});
+$("edit").onclick = () => {$("done").hidden=true;f.hidden=false;$("name").focus()};
+$("copy").onclick = async () => {
+  try{await navigator.clipboard.writeText($("msg").textContent);$("copy").textContent="Copied"}
+  catch{getSelection().selectAllChildren($("msg"));$("copy").textContent="Selected: now copy it"}
+  setTimeout(()=>$("copy").textContent="Copy message",2500);
+};
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body></html>

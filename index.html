@@ -173,17 +173,23 @@ figure{margin:0}figcaption{font-size:15px;margin-top:8px;color:#5b4b80}
 </section>
 
 <style>
-.news{background:#efe9fb}.news .in{display:grid;gap:32px}.news .cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 26px}
-.news article{display:grid;gap:4px;align-content:start}.news button{border:0;padding:0;background:#fff;border-radius:12px;overflow:hidden;cursor:zoom-in;margin-bottom:10px;box-shadow:0 2px 14px #2a145822}
-.news img{height:auto;aspect-ratio:4/5;object-fit:contain;object-position:50% 0;padding:10px 10px 0}.news .d{font-size:15px;color:#5b4b80}.news a{font-weight:700;padding:10px 0;width:max-content}
-@media(max-width:1000px){.news .cards{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.news .cards{grid-template-columns:minmax(0,1fr)}}
+.news{background:#efe9fb;padding-bottom:clamp(44px,7vw,80px)}.news .top{max-width:1240px;margin:auto;padding:clamp(52px,8vw,92px) clamp(18px,4vw,40px) 28px;display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between}
+#cards{--g:max(clamp(18px,4vw,40px),calc((100vw - 1160px)/2));display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px var(--g) 18px;scroll-padding-inline:var(--g)}
+#cards article{flex:none;width:min(300px,78vw);scroll-snap-align:start;display:grid;gap:4px;align-content:start}#cards button{border:0;padding:0;background:#fff;border-radius:12px;overflow:hidden;cursor:zoom-in;margin-bottom:10px;box-shadow:0 2px 10px #2a145822}
+#cards img{height:auto;aspect-ratio:4/5;object-fit:contain;padding:10px}.news .d{font-size:15px;color:#5b4b80}#cards a{font-weight:700;padding:10px 0;width:max-content}
 </style>
-<section class="news" id="news"><div class="in"><h2>In the news</h2><div class="cards">
-<article><button type="button" aria-label="Enlarge clipping from Sikkim Express"><img loading="lazy" src="img/news/express.webp" width="956" height="1126" alt="Sikkim Express, 27 December 2026"></button><h3>Sikkim Express</h3><p class="d">27 December 2026</p><p lang="en">Brum Dai Festival 2027 preparations at Yangang</p></article>
-<article><button type="button" aria-label="Enlarge clipping from Northeast Today"><img loading="lazy" src="img/news/net.webp" width="856" height="1139" alt="Northeast Today, 28 December 2026"></button><h3>Northeast Today</h3><p class="d">28 December 2026</p><p lang="en">Sikkim To Host First-Ever Brum Dai Festival On January 6–7 To Promote Indigenous Culture</p><a target="_blank" rel="noopener" href="https://northeasttoday.in/northeast/sikkim-to-host-first-ever-brum-dai-festival-on-january-6-7-to-promote-indigenous-culture/">Read the article</a></article>
-<article><button type="button" aria-label="Enlarge clipping from Nepali press"><img loading="lazy" src="img/news/nepali.webp" width="848" height="957" alt="Nepali press, December 2026"></button><h3>Nepali press</h3><p class="d">December 2026</p><p lang="ne">सिक्किममा पहिलोपटक दुईदिने ब्रुम दाँई महोत्सव आयोजना हुने</p></article>
-<article><button type="button" aria-label="Enlarge clipping from NE India Broadcast"><img loading="lazy" src="img/news/neib.webp" width="912" height="1232" alt="NE India Broadcast, 31 December 2026"></button><h3>NE India Broadcast</h3><p class="d">31 December 2026</p><p lang="en">From 28 Households to a Statewide Buzz: Brum Dai Festival Emerges as a Celebration of Community Spirit and Rural Heritage</p><a target="_blank" rel="noopener" href="https://neindiabroadcast.com/2026/12/31/from-28-households-to-a-statewide-buzz-brum-dai-festival-emerges-as-a-celebration-of-community-spirit-and-rural-heritage/">Read the article</a></article>
-</div></div></section>
+<section class="news" id="news"><div class="top"><h2>In the news</h2><div class="row"><button class="btn" id="nprev" type="button">Previous</button><button class="btn" id="nnext" type="button">Next</button></div></div>
+<div id="cards" tabindex="0" role="region" aria-label="News coverage of the festival">
+<article><button type="button" aria-label="Enlarge coverage from Sikkim Express"><img loading="lazy" src="img/news/express.webp" width="956" height="1126" alt="Sikkim Express"></button><h3>Sikkim Express</h3><p class="d">27 December 2026</p><p lang="en">Brum Dai Festival 2027 preparations at Yangang</p></article>
+<article><button type="button" aria-label="Enlarge coverage from NE India Broadcast"><img loading="lazy" src="img/news/neib.webp" width="912" height="1232" alt="NE India Broadcast"></button><h3>NE India Broadcast</h3><p class="d">31 December 2026</p><p lang="en">From 28 Households to a Statewide Buzz: Brum Dai Festival Emerges as a Celebration of Community Spirit and Rural Heritage</p><a target="_blank" rel="noopener" href="https://neindiabroadcast.com/2026/12/31/from-28-households-to-a-statewide-buzz-brum-dai-festival-emerges-as-a-celebration-of-community-spirit-and-rural-heritage/">Read the article</a></article>
+<article><button type="button" aria-label="Enlarge coverage from Nepali press"><img loading="lazy" src="img/news/nepali.webp" width="848" height="957" alt="Nepali press"></button><h3>Nepali press</h3><p class="d">December 2026</p><p lang="ne">सिक्किममा पहिलोपटक दुईदिने ब्रुम दाँई महोत्सव आयोजना हुने</p></article>
+<article><button type="button" aria-label="Enlarge coverage from Northeast Today"><img loading="lazy" src="img/news/net.webp" width="856" height="1139" alt="Northeast Today"></button><h3>Northeast Today</h3><p class="d">28 December 2026</p><p lang="en">Sikkim To Host First-Ever Brum Dai Festival On January 6–7 To Promote Indigenous Culture</p><a target="_blank" rel="noopener" href="https://northeasttoday.in/northeast/sikkim-to-host-first-ever-brum-dai-festival-on-january-6-7-to-promote-indigenous-culture/">Read the article</a></article>
+<article><button type="button" aria-label="Enlarge coverage from Travelwire"><img loading="lazy" src="img/news/travelwire.webp" width="1150" height="1011" alt="Travelwire"></button><h3>Travelwire</h3><p lang="en">Sikkim To Celebrate First Brum Dai Festival On January 6–7, Showcasing Indigenous Heritage</p></article>
+<article><button type="button" aria-label="Enlarge coverage from Government of Sikkim"><img loading="lazy" src="img/news/govt.webp" width="1150" height="569" alt="Government of Sikkim"></button><h3>Government of Sikkim</h3><p class="d">31 December 2026, official social media</p><p lang="en">Built by the community: from 28 households to a collective movement</p></article>
+<article><button type="button" aria-label="Enlarge coverage from Siliguri 24x7 News"><img loading="lazy" src="img/news/siliguri.webp" width="1150" height="805" alt="Siliguri 24x7 News"></button><h3>Siliguri 24x7 News</h3><p lang="en">Sikkim To Host First-Ever Brum Dai Festival On January 6–7 To Promote Indigenous Culture</p></article>
+<article><button type="button" aria-label="Enlarge coverage from Hello Northeast"><img loading="lazy" src="img/news/hello.webp" width="1046" height="1300" alt="Hello Northeast"></button><h3>Hello Northeast</h3><p class="d">Instagram</p><p lang="en">Sikkim To Host Inaugural Brum Dai Festival in Namchi District on January 6–7, 2027</p></article>
+<article><button type="button" aria-label="Enlarge coverage from Aawaz Originals"><img loading="lazy" src="img/news/aawaz.webp" width="1035" height="1300" alt="Aawaz Originals"></button><h3>Aawaz Originals</h3><p lang="en">The fields fill with music and dance</p></article>
+</div></section>
 
 <section><div class="in rules why"><h2>Why it matters</h2><ul>
 <li><h3>Honours our heritage</h3><p>Respects our farming roots and ancestral wisdom.</p></li>
@@ -371,7 +377,10 @@ const step = d => {
 $("prev").onclick = () => step(-1); $("next").onclick = () => step(1);
 strip.addEventListener("scroll",()=>{$("nth").textContent=`${current()+1} of ${figs.length}`},{passive:true});
 strip.addEventListener("keydown",e=>{if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();step(e.key==="ArrowRight"?1:-1)}});
-for(const box of [strip,$("news")]) box.addEventListener("click",e=>{const i=e.target.closest("button")?.querySelector("img");if(!i)return;big.querySelector("img").src=i.src;big.querySelector("img").alt=i.alt;big.querySelector("p").textContent=i.alt;big.showModal()});
+const cards = $("cards"), slide = d => cards.scrollBy({left:d*(cards.firstElementChild.offsetWidth+24),behavior:calm?"auto":"smooth"});
+$("nprev").onclick = () => slide(-1); $("nnext").onclick = () => slide(1);
+cards.addEventListener("keydown",e=>{if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();slide(e.key==="ArrowRight"?1:-1)}});
+for(const box of [strip,cards]) box.addEventListener("click",e=>{const i=e.target.closest("button")?.querySelector("img");if(!i)return;big.querySelector("img").src=i.src;big.querySelector("img").alt=i.alt;big.querySelector("p").textContent=i.alt;big.showModal()});
 big.addEventListener("click",e=>{if(e.target===big||e.target.closest("button"))big.close()});
 
 const f = $("f");

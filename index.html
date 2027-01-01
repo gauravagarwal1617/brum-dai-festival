@@ -120,10 +120,10 @@ figure{margin:0}figcaption{font-size:15px;margin-top:8px;color:#5b4b80}
 </div></div></section>
 
 <style>
-.making{background:var(--ink);color:#fff}.making .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:36px clamp(32px,8vw,110px);align-items:center;max-width:1120px}
+.making{background:var(--ink);color:#fff}.making .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:36px clamp(28px,5vw,64px);align-items:center}
 .making .c{display:grid;gap:18px}.making h3,.making b{color:var(--gold)}.making b{font:800 clamp(64px,9vw,104px)/.9 "Baloo 2",sans-serif;display:block}
-.making video{display:block;width:100%;aspect-ratio:9/16;border-radius:20px;background:#0d2420}.making .end{font:700 24px/1.25 "Baloo 2",sans-serif;text-wrap:balance}
-@media(max-width:760px){.making .in{grid-template-columns:minmax(0,1fr)}.making video{max-width:340px;margin:auto}}
+.making video{display:block;width:100%;aspect-ratio:16/9;border-radius:20px;background:#0d2420}.making .end{font:700 24px/1.25 "Baloo 2",sans-serif;text-wrap:balance}
+@media(max-width:760px){.making .in{grid-template-columns:minmax(0,1fr)}}
 .why{padding-top:clamp(52px,8vw,92px)!important}
 </style>
 <section class="making" id="making"><div class="in">
@@ -132,7 +132,7 @@ figure{margin:0}figcaption{font-size:15px;margin-top:8px;color:#5b4b80}
 <p>Without any professional event management, the villagers are contributing their time, resources, skills and collective efforts to make this unique festival a reality.</p>
 <p>Rooted in the spirit of Vocal for Local, Connect to Earth and Conservation of Heritage, the Brum Dai Festival is a beautiful example of community ownership, rural unity and self-reliance.</p>
 <p class="end">Not just a festival, but a celebration of what a united community can achieve.</p></div>
-<video controls playsinline preload="none" poster="img/making-poster.webp" aria-label="The making of Brum Dai Festival, 1 minute 29 seconds"><source src="brum-dai-making.mp4" type="video/mp4"><a href="brum-dai-making.mp4">Watch the making of the festival</a></video>
+<video controls playsinline preload="none" poster="img/built-poster.webp" aria-label="The making of a festival, 3 minutes 10 seconds"><source src="brum-dai-built.mp4" type="video/mp4"><a href="brum-dai-built.mp4">Watch the making of the festival</a></video>
 </div></section>
 
 <style>
@@ -203,6 +203,20 @@ figure{margin:0}figcaption{font-size:15px;margin-top:8px;color:#5b4b80}
 <article><button type="button" aria-label="Enlarge coverage from Aawaz Originals"><img loading="lazy" src="img/news/aawaz.webp" width="1035" height="1300" alt="Aawaz Originals"></button><h3>Aawaz Originals</h3><p lang="en">The fields fill with music and dance</p></article>
 </div></section>
 
+<style>
+.vids{background:var(--ink);color:#fff;padding-bottom:clamp(44px,7vw,80px)}.vids .top{max-width:1240px;margin:auto;padding:clamp(52px,8vw,92px) clamp(18px,4vw,40px) 28px;display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between}.vids .btn{border-color:#fff;color:#fff}.vids .btn:hover{background:#fff;color:var(--ink)}
+#clips{--g:max(clamp(18px,4vw,40px),calc((100vw - 1160px)/2));display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px var(--g) 18px;scroll-padding-inline:var(--g)}
+#clips article{flex:none;width:min(290px,78vw);scroll-snap-align:start}#clips video{display:block;width:100%;aspect-ratio:9/16;border-radius:16px;background:#0d2420;margin-bottom:12px}#clips h3{font-size:21px;color:var(--gold)}#clips p{font-size:15px;color:#d8cbf2;margin-top:4px}
+</style>
+<section class="vids" id="videos"><div class="top"><h2>More videos</h2><div class="row"><button class="btn" id="vprev" type="button">Previous</button><button class="btn" id="vnext" type="button">Next</button></div></div>
+<div id="clips" tabindex="0" role="region" aria-label="Festival videos">
+<article><video controls playsinline preload="none" poster="img/games-poster.webp" aria-label="Traditional games and how to play them, 50 seconds"><source src="brum-dai-games.mp4" type="video/mp4"><a href="brum-dai-games.mp4">Watch</a></video><h3>Traditional games and how to play them</h3><p>50 seconds</p></article>
+<article><video controls playsinline preload="none" poster="img/food-poster.webp" aria-label="Taste our tradition: food and drinks, 57 seconds"><source src="brum-dai-food.mp4" type="video/mp4"><a href="brum-dai-food.mp4">Watch</a></video><h3>Taste our tradition: food and drinks</h3><p>57 seconds</p></article>
+<article><video controls playsinline preload="none" poster="img/making-poster.webp" aria-label="The festival at a glance, 1 min 29 sec"><source src="brum-dai-making.mp4" type="video/mp4"><a href="brum-dai-making.mp4">Watch</a></video><h3>The festival at a glance</h3><p>1 min 29 sec</p></article>
+<article><video controls playsinline preload="none" poster="img/invitation-poster.webp" aria-label="Dai Mela: the official theme song by Ananta Chettri, 4 min 15 sec"><source src="brum-dai-invitation.mp4" type="video/mp4"><a href="brum-dai-invitation.mp4">Watch</a></video><h3>Dai Mela: the official theme song by Ananta Chettri</h3><p>4 min 15 sec</p></article>
+<article><video controls playsinline preload="none" poster="img/flag-poster.webp" aria-label="The flag over Brum Tar, 26 seconds"><source src="brum-dai-flag.mp4" type="video/mp4"><a href="brum-dai-flag.mp4">Watch</a></video><h3>The flag over Brum Tar</h3><p>26 seconds</p></article>
+</div></section>
+
 <section><div class="in rules why"><h2>Why it matters</h2><ul>
 <li><h3>Honours our heritage</h3><p>Respects our farming roots and ancestral wisdom.</p></li>
 <li><h3>Celebrates abundance</h3><p>Shares the joy of a good harvest.</p></li>
@@ -230,7 +244,7 @@ figure{margin:0}figcaption{font-size:15px;margin-top:8px;color:#5b4b80}
 <div class="scenes">
 <article class="big"><img loading="lazy" src="img/dai.webp" alt="Illustration of villagers threshing paddy by hand"><h3>Live Dai demonstration</h3><p>Witness the traditional paddy threshing ritual and celebrate the farmers who sustain our communities.</p></article>
 <article><img loading="lazy" src="img/dance.webp" alt="Illustration of dancers in traditional clothing"><h3>Music and dance</h3><p>Enjoy the rhythm of our hills, traditional dance and community celebrations.</p></article>
-<article><img loading="lazy" src="img/games.webp" alt="Illustration of children playing on a bamboo swing"><h3>Games from our childhood</h3><p>Lingay Ping, Khoppi, Chungi, Toal, Pittu, Phalmare, Chakka Chuli, Dice and Baas Chadne. <a href="#register">Ask to take part</a></p></article>
+<article><img loading="lazy" src="img/games.webp" alt="Illustration of children playing on a bamboo swing"><h3>Games from our childhood</h3><p>Lingay Ping, Khoppi, Chungi, Toal, Pittu, Faal Marey, Chakka Chuli, Dice and Baas Chadne. <a href="#register">Ask to take part</a></p></article>
 </div>
 <div class="farm"><b>Top three</b><div><h3>Honouring our farmers</h3><p>Awards for the top three paddy producers at the constituency level.</p></div></div>
 </div></section>
@@ -355,7 +369,7 @@ footer img{width:110px;height:110px;border-radius:50%}footer b{font:800 26px/1.1
 // endpoint that accepts a JSON POST here. While empty, the form prepares a
 // message that the visitor sends to the Sports Committee.
 const FORM_ENDPOINT = "";
-const GAMES = ["Lingay Ping","Khoppi","Chungi","Toal","Pittu","Phalmare","Chakka Chuli","Dice","Baas Chadne"];
+const GAMES = ["Lingay Ping","Khoppi","Chungi","Toal","Pittu","Faal Marey","Chakka Chuli","Dice","Baas Chadne"];
 const PHONES = ["74320 90267","95938 89591","76023 59975"];
 const $ = id => document.getElementById(id);
 
@@ -389,9 +403,13 @@ const step = d => {
 $("prev").onclick = () => step(-1); $("next").onclick = () => step(1);
 strip.addEventListener("scroll",()=>{$("nth").textContent=`${current()+1} of ${figs.length}`},{passive:true});
 strip.addEventListener("keydown",e=>{if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();step(e.key==="ArrowRight"?1:-1)}});
-const cards = $("cards"), slide = d => cards.scrollBy({left:d*(cards.firstElementChild.offsetWidth+24),behavior:calm?"auto":"smooth"});
-$("nprev").onclick = () => slide(-1); $("nnext").onclick = () => slide(1);
-cards.addEventListener("keydown",e=>{if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();slide(e.key==="ArrowRight"?1:-1)}});
+// News and video rows
+const cards = $("cards"), clips = $("clips");
+for(const [row,prev,next] of [[cards,"nprev","nnext"],[clips,"vprev","vnext"]]){
+  const slide = d => row.scrollBy({left:d*(row.firstElementChild.offsetWidth+24),behavior:calm?"auto":"smooth"});
+  $(prev).onclick = () => slide(-1); $(next).onclick = () => slide(1);
+  row.addEventListener("keydown",e=>{if(e.target===row&&(e.key==="ArrowRight"||e.key==="ArrowLeft")){e.preventDefault();slide(e.key==="ArrowRight"?1:-1)}});
+}
 for(const box of [strip,cards]) box.addEventListener("click",e=>{const i=e.target.closest("button")?.querySelector("img");if(!i)return;big.querySelector("img").src=i.src;big.querySelector("img").alt=i.alt;big.querySelector("p").textContent=i.alt;big.showModal()});
 big.addEventListener("click",e=>{if(e.target===big||e.target.closest("button"))big.close()});
 

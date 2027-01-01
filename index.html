@@ -244,7 +244,7 @@ figure{margin:0}figcaption{font-size:15px;margin-top:8px;color:#5b4b80}
 <div class="scenes">
 <article class="big"><img loading="lazy" src="img/dai.webp" alt="Illustration of villagers threshing paddy by hand"><h3>Live Dai demonstration</h3><p>Witness the traditional paddy threshing ritual and celebrate the farmers who sustain our communities.</p></article>
 <article><img loading="lazy" src="img/dance.webp" alt="Illustration of dancers in traditional clothing"><h3>Music and dance</h3><p>Enjoy the rhythm of our hills, traditional dance and community celebrations.</p></article>
-<article><img loading="lazy" src="img/games.webp" alt="Illustration of children playing on a bamboo swing"><h3>Games from our childhood</h3><p>Compete in nine games, from Pittu, Toal and Khoppi to Baas Chadne and Tug of War. Enjoy the Lingay Ping and Chakka Chuli swings, and a game of Dice. <a href="#register">See all nine and join</a></p></article>
+<article><img loading="lazy" src="img/games.webp" alt="Illustration of children playing on a bamboo swing"><h3>Games from our childhood</h3><p>Compete in nine games, from Pittu, Toal and Khoppi to Pole Climbing and Tug of War. Enjoy the Lingay Ping and Chakka Chuli swings, and a game of Dice. <a href="#register">See all nine and join</a></p></article>
 </div>
 <div class="farm"><b>Top three</b><div><h3>Honouring our farmers</h3><p>Awards for the top three paddy producers at the constituency level.</p></div></div>
 </div></section>
@@ -290,8 +290,8 @@ fieldset{border:0;margin:0;padding:0}.chips{display:flex;flex-wrap:wrap;gap:10px
 </style>
 <section class="reg" id="register"><div class="in">
 <div class="side"><h2>Join the village games</h2>
-<p>Fill in the form to send your details to the Sports Committee, who handle game rules and registration.</p>
-<p>Your place is confirmed only when the committee replies. You can also register on the spot at Brum Tar, or call them:</p>
+<p>Tell the Sports Committee which games you’d like to play. <a href="#rules">Read the rules</a> first.</p>
+<p><strong>You must still register at the venue before each game.</strong> This form helps the committee plan, but it does not hold your place. For questions, call:</p>
 <div class="phones"><a href="tel:+917432090267">+91 74320 90267</a><a href="tel:+919593889591">+91 95938 89591</a><a href="tel:+917602359975">+91 76023 59975</a></div></div>
 <div class="card">
 <form id="f" novalidate>
@@ -303,13 +303,47 @@ fieldset{border:0;margin:0;padding:0}.chips{display:flex;flex-wrap:wrap;gap:10px
 <fieldset class="w"><legend>Which day can you come?</legend><div class="chips"><label><input type="radio" name="day" id="day-b" value="Both days" checked>Both days</label><label><input type="radio" name="day" id="day-6" value="6 January">6 January</label><label><input type="radio" name="day" id="day-7" value="7 January">7 January</label></div></fieldset>
 <div class="w"><label for="people">How many players?</label><input id="people" name="people" type="number" inputmode="numeric" min="1" max="50" value="1"><span class="err" id="e-people"></span><small>For team games, count everyone in your team.</small></div>
 <div class="w"><label for="note">Anything to ask or add? (optional)</label><textarea id="note" name="note" rows="3" maxlength="400"></textarea></div>
-<div class="w"><button class="btn go" id="sub" type="submit">Send my registration</button><small>Your details are used only to organise the games.</small></div>
+<div class="w"><button class="btn go" id="sub" type="submit">Send my details</button><small>Your details are used only to organise the games.</small></div>
 </form>
 <div id="done" hidden tabindex="-1">
 <h3 id="dh"></h3><p id="dp"></p><p id="msg"></p>
 <div class="send" id="send"></div>
 <div class="row"><button class="btn" id="copy" type="button">Copy message</button><button class="btn" id="edit" type="button">Edit details</button></div>
 </div></div></div></section>
+
+<style>
+.book .in{display:grid;gap:32px}.book .head p{margin-top:12px}.games{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:start}
+.book details{border:2px solid var(--line);border-radius:14px}.book details[open]{border-color:var(--ink)}
+.book summary{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 18px;min-height:64px;cursor:pointer;list-style:none;border-radius:12px}.book summary::-webkit-details-marker{display:none}
+.book summary b{font:700 21px/1.2 "Baloo 2",sans-serif}.book summary small{margin-top:1px}.book summary::after{content:"+";font:700 28px/1 "Baloo 2",sans-serif;color:var(--red)}.book details[open] summary::after{content:"–"}
+.book details ul{margin:0;padding:0 18px 18px 36px;display:grid;gap:8px}.book details li::marker{color:var(--red)}
+.gen{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 36px}.gen h4{font:700 19px/1.25 "Baloo 2",sans-serif;margin:0 0 3px}
+@media(max-width:900px){.games,.gen{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:620px){.games,.gen{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="book" id="rules"><div class="in">
+<div class="head"><h2>Rules for the games</h2><p>Tap a game to see how it is played and won.</p></div>
+<div class="games">
+<details><summary><span><b>Pittu</b><small>Seven stones</small></span></summary><ul><li>Open to all, with a maximum of 2 teams and 5–6 players per team.</li><li>One team knocks down and rebuilds the seven stones while the other tries to hit its players with the ball, below the waist.</li><li>Teams then switch roles. Best of three rounds wins.</li><li>Stay within the boundary. Physical contact is prohibited.</li></ul></details>
+<details><summary><span><b>Laatha Batney</b><small>Making thick straw rope</small></span></summary><ul><li>Open to all, with 2 players per team and a maximum of 5 teams.</li><li>Make a thick straw rope (Laatha) within the time limit, using the straw provided.</li><li>The longest Laatha wins.</li></ul></details>
+<details><summary><span><b>Chungi</b><small>For girls</small></span></summary><ul><li>Open to all girls. Each plays individually with a rubber chungi.</li><li>Keep the chungi in the air without dropping it.</li><li>The longest juggling time wins. A tie means another round.</li></ul></details>
+<details><summary><span><b>City Bomb Blast</b><small>For girls</small></span></summary><ul><li>Open to all girls. Each player is given a city name.</li><li>While the music plays, players exchange city names.</li><li>When it stops, the committee announces the city that has been bombed, and whoever holds that name is out.</li><li>The last player remaining wins.</li></ul></details>
+<details><summary><span><b>Toal</b><small>Marble game</small></span></summary><ul><li>Open to all. To qualify, toss your Toal as close as possible to the Khoppi. The nearest 10 go through.</li><li>In the main game, hit other marbles with your Toal. The most marbles hit wins.</li><li>Crossing the circular boundary while attempting a hit means disqualification.</li></ul></details>
+<details><summary><span><b>Khoppi</b><small>Coin game</small></span></summary><ul><li>Open to all, with a maximum of 10 players. Qualify by tossing coins from the line near the Khoppi.</li><li>Coins that land inside the Khoppi belong to the player who tossed them. Hitting the target coin from the set distance collects all the coins.</li><li>3–5 rounds, as the committee decides.</li><li>The committee provides the coins. Bring notes to exchange for them.</li></ul></details>
+<details><summary><span><b>Faal Marey</b><small>Uphill race</small></span></summary><ul><li>Around 20 or more runners may register.</li><li>Report to the starting point announced by the committee before the race begins.</li><li>Follow the marked uphill route. No shortcuts.</li><li>First across the finishing line wins.</li></ul></details>
+<details><summary><span><b>Pole Climbing</b><small>Baas Chadne</small></span></summary><ul><li>Only for registered climbers who meet the committee’s safety requirements.</li><li>The bamboo pole may be greased or made slippery.</li><li>One climber at a time. No outside help or equipment unless the safety supervisor approves it.</li><li>The pole must be inspected for stability, and climbing stops if the setup or weather is unsafe.</li><li>The first to reach the top, as verified by the judges, wins. If nobody reaches it in time, the committee may allow another attempt or decide by criteria announced beforehand.</li></ul></details>
+<details><summary><span><b>Tug of War</b><small>Team event</small></span></summary><ul><li>Open to all, with 10 players per team. The number of teams is decided on the spot.</li><li>Pull the other team beyond the centre line to win.</li><li>No sitting, wrapping the rope around the body or unfair means.</li></ul></details>
+</div>
+<h3>For every game</h3>
+<div class="gen">
+<div><h4>Register at the venue</h4><p>The committee registers every player on the spot before each game.</p></div>
+<div><h4>Follow instructions</h4><p>Listen to the organisers, referees and judges.</p></div>
+<div><h4>Play fair</h4><p>Cheating, misconduct or deliberately breaking the rules may mean disqualification.</p></div>
+<div><h4>Show respect</h4><p>Respect fellow competitors and avoid arguments.</p></div>
+<div><h4>Disputes</h4><p>Take any protest to the organising committee. Its decision is final.</p></div>
+<div><h4>Changes</h4><p>The committee may make reasonable changes to the schedule, format or rules, and will tell players before the event.</p></div>
+</div>
+<div class="row"><a class="btn" target="_blank" rel="noopener" href="brum-dai-games-rules.pdf">Full rules (PDF)</a><a class="btn go" href="#register">Join the games</a></div>
+</div></section>
 
 <style>
 .visit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}.visit .c{display:grid;gap:22px}.visit img{border-radius:20px;aspect-ratio:5/4}
@@ -371,14 +405,14 @@ footer img{width:110px;height:110px;border-radius:50%}footer b{font:800 26px/1.1
 // fails, the visitor can send the same details on WhatsApp instead.
 const FORM_ENDPOINT = "https://script.google.com/macros/s/AKfycbzZWOWsg9Y-rDTt2nnYg1VL_R6GXF60AdSISrFttSKNqb9oQBh71G_19yzoC3yVk9KYrA/exec";
 const GAMES = [
-  ["Pittu","Seven stones. 5–6 players per team, best of 3 rounds"],
-  ["Laatha Batney","Straw rope making. 2 players per team, longest rope wins"],
+  ["Pittu","Seven stones. 2 teams of 5–6, best of 3 rounds"],
+  ["Laatha Batney","Straw rope making. 2 per team, up to 5 teams"],
   ["Chungi","Girls’ competition. Longest continuous juggling wins"],
   ["City Bomb Blast","Girls’ musical game. Last remaining player wins"],
   ["Toal","Marbles. Up to 10 qualify, most hits wins"],
   ["Khoppi","Coin game. Maximum 10 players, 3–5 rounds"],
   ["Faal Marey","Uphill race. First across the finish line wins"],
-  ["Baas Chadne","Bamboo pole climbing with safety supervisors. First to the top wins"],
+  ["Pole Climbing","Baas Chadne. Safety-approved climbers only, one at a time"],
   ["Tug of War","10 players per team"]
 ];
 const PHONES = ["74320 90267","95938 89591","76023 59975"];
@@ -438,8 +472,8 @@ f.addEventListener("input",()=>{if(tried)show(check(read()))});
 const text = d => `Brum Dai Festival 2027: games registration\n\nName: ${d.name}\nMobile: +91 ${d.phone.slice(0,5)} ${d.phone.slice(5)}\nVillage or town: ${d.village}\nAge group: ${d.age}\nGames: ${d.games.join(", ")}\nDay: ${d.day}\nPlayers: ${d.people}${d.note?"\nNote: "+d.note:""}\n\nPlease confirm my place and share the rules and timings.`;
 
 const finish = (d,sent,failed,no) => {
-  $("dh").textContent = sent ? "Registration received"+(no?": number "+no:"") : "Your message is ready. Now send it.";
-  $("dp").textContent = sent ? "Thank you, "+d.name+". The Sports Committee will contact you on +91 "+d.phone.slice(0,5)+" "+d.phone.slice(5)+" to confirm your place. Take a screenshot to keep this number." : (failed?"We could not send it online. ":"")+"Nothing has been sent yet. Choose a Sports Committee number to open WhatsApp with this message filled in. If it isn’t on WhatsApp, copy the message or call.";
+  $("dh").textContent = sent ? "Details received"+(no?": number "+no:"") : "Your message is ready. Now send it.";
+  $("dp").textContent = sent ? "Thank you, "+d.name+". The Sports Committee has your details. Please register at the venue before each game to take part. Take a screenshot to keep this number." : (failed?"We could not send it online. ":"")+"Nothing has been sent yet. Choose a Sports Committee number to open WhatsApp with this message filled in. If it isn’t on WhatsApp, copy the message or call.";
   $("msg").textContent = sent ? text(d).replace(/\n\nPlease confirm[^]*$/,"") : text(d);
   $("send").hidden = sent; $("copy").hidden = sent; $("edit").textContent = sent ? "Register someone else" : "Edit details";
   $("send").innerHTML = PHONES.map((p,i)=>`<a class="btn ${i?"":"go"}" target="_blank" rel="noopener" href="https://wa.me/91${p.replace(" ","")}?text=${encodeURIComponent(text(d))}">WhatsApp +91 ${p}</a>`).join("");
@@ -458,7 +492,7 @@ f.addEventListener("submit",async e=>{
   // text/plain keeps this a simple request, which Google's script service needs
   try{out=await (await fetch(FORM_ENDPOINT,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(d),signal:stop.signal})).json()}catch{}
   clearTimeout(timer);
-  $("sub").disabled = false; $("sub").textContent = "Send my registration";
+  $("sub").disabled = false; $("sub").textContent = "Send my details";
   finish(d,out.ok===true,out.ok!==true,out.no);
 });
 $("edit").onclick = () => {$("done").hidden=true;f.hidden=false;$("name").focus()};

@@ -244,7 +244,7 @@ figure{margin:0}figcaption{font-size:15px;margin-top:8px;color:#5b4b80}
 <div class="scenes">
 <article class="big"><img loading="lazy" src="img/dai.webp" alt="Illustration of villagers threshing paddy by hand"><h3>Live Dai demonstration</h3><p>Witness the traditional paddy threshing ritual and celebrate the farmers who sustain our communities.</p></article>
 <article><img loading="lazy" src="img/dance.webp" alt="Illustration of dancers in traditional clothing"><h3>Music and dance</h3><p>Enjoy the rhythm of our hills, traditional dance and community celebrations.</p></article>
-<article><img loading="lazy" src="img/games.webp" alt="Illustration of children playing on a bamboo swing"><h3>Games from our childhood</h3><p>Lingay Ping, Khoppi, Chungi, Toal, Pittu, Faal Marey, Chakka Chuli, Dice and Baas Chadne. <a href="#register">Ask to take part</a></p></article>
+<article><img loading="lazy" src="img/games.webp" alt="Illustration of children playing on a bamboo swing"><h3>Games from our childhood</h3><p>Compete in nine games, from Pittu, Toal and Khoppi to Baas Chadne and Tug of War. Enjoy the Lingay Ping and Chakka Chuli swings, and a game of Dice. <a href="#register">See all nine and join</a></p></article>
 </div>
 <div class="farm"><b>Top three</b><div><h3>Honouring our farmers</h3><p>Awards for the top three paddy producers at the constituency level.</p></div></div>
 </div></section>
@@ -280,6 +280,8 @@ input:not([type=checkbox]):not([type=radio]),select,textarea{width:100%;min-heig
 fieldset{border:0;margin:0;padding:0}.chips{display:flex;flex-wrap:wrap;gap:10px}
 .chips label{display:flex;align-items:center;gap:9px;min-height:46px;padding:8px 16px 8px 13px;border:2px solid #8d7fae;border-radius:999px;margin:0;font-weight:600;cursor:pointer}
 .chips label:has(:checked){background:var(--ink);border-color:var(--ink);color:#fff}.chips input{width:19px;height:19px;margin:0;accent-color:var(--gold)}
+#glist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#glist label{display:flex;gap:12px;align-items:flex-start;margin:0;padding:12px 14px;border:2px solid #8d7fae;border-radius:12px;cursor:pointer;font-weight:400}#glist input{flex:none;width:20px;height:20px;margin:3px 0 0;accent-color:var(--gold)}#glist small{margin-top:2px}
+#glist label:has(:checked){background:var(--ink);border-color:var(--ink);color:#fff}#glist label:has(:checked) small{color:#d8cbf2}@media(max-width:600px){#glist{grid-template-columns:minmax(0,1fr)}}
 .err{color:#b3200a;font-weight:600;font-size:15px;margin-top:5px;display:block}.err:empty{display:none}[aria-invalid=true]{border-color:#b3200a!important}
 #done{display:grid;gap:18px}[hidden]{display:none!important}
 #msg{white-space:pre-wrap;overflow-wrap:anywhere;background:#f3effa;border-radius:12px;padding:16px 18px;margin:0;font:16px/1.55 Mukta,sans-serif;max-width:none}
@@ -289,7 +291,7 @@ fieldset{border:0;margin:0;padding:0}.chips{display:flex;flex-wrap:wrap;gap:10px
 <section class="reg" id="register"><div class="in">
 <div class="side"><h2>Join the village games</h2>
 <p>Fill in the form and we’ll turn it into a ready message for the Sports Committee, who handle game rules and registration.</p>
-<p>Your place is confirmed only when the committee replies. You can also call them:</p>
+<p>Your place is confirmed only when the committee replies. You can also register on the spot at Brum Tar, or call them:</p>
 <div class="phones"><a href="tel:+917432090267">+91 74320 90267</a><a href="tel:+919593889591">+91 95938 89591</a><a href="tel:+917602359975">+91 76023 59975</a></div></div>
 <div class="card">
 <form id="f" novalidate>
@@ -297,9 +299,9 @@ fieldset{border:0;margin:0;padding:0}.chips{display:flex;flex-wrap:wrap;gap:10px
 <div><label for="phone">Mobile number</label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="18"><span class="err" id="e-phone"></span></div>
 <div><label for="village">Village or town</label><input id="village" name="village" autocomplete="address-level2" maxlength="80"><span class="err" id="e-village"></span></div>
 <div><label for="age">Player’s age group</label><select id="age" name="age"><option value="">Choose one</option><option>Under 12</option><option>12 to 17</option><option>18 to 39</option><option>40 to 59</option><option>60 and above</option></select><span class="err" id="e-age"></span><small>For a child, give a parent’s mobile number.</small></div>
-<fieldset class="w" id="games" aria-describedby="e-games"><legend>Which games?</legend><div class="chips" id="glist"></div><span class="err" id="e-games"></span></fieldset>
+<fieldset class="w" id="games" aria-describedby="e-games"><legend>Which games?</legend><div id="glist"></div><span class="err" id="e-games"></span></fieldset>
 <fieldset class="w"><legend>Which day can you come?</legend><div class="chips"><label><input type="radio" name="day" id="day-b" value="Both days" checked>Both days</label><label><input type="radio" name="day" id="day-6" value="6 January">6 January</label><label><input type="radio" name="day" id="day-7" value="7 January">7 January</label></div></fieldset>
-<div class="w"><label for="people">How many players?</label><input id="people" name="people" type="number" inputmode="numeric" min="1" max="50" value="1"><span class="err" id="e-people"></span><small>Count everyone if you are entering as a group.</small></div>
+<div class="w"><label for="people">How many players?</label><input id="people" name="people" type="number" inputmode="numeric" min="1" max="50" value="1"><span class="err" id="e-people"></span><small>For team games, count everyone in your team.</small></div>
 <div class="w"><label for="note">Anything to ask or add? (optional)</label><textarea id="note" name="note" rows="3" maxlength="400"></textarea></div>
 <div class="w"><button class="btn go" id="sub" type="submit">Prepare my registration</button></div>
 </form>
@@ -369,11 +371,21 @@ footer img{width:110px;height:110px;border-radius:50%}footer b{font:800 26px/1.1
 // endpoint that accepts a JSON POST here. While empty, the form prepares a
 // message that the visitor sends to the Sports Committee.
 const FORM_ENDPOINT = "";
-const GAMES = ["Lingay Ping","Khoppi","Chungi","Toal","Pittu","Faal Marey","Chakka Chuli","Dice","Baas Chadne"];
+const GAMES = [
+  ["Pittu","Seven stones. 5–6 players per team, best of 3 rounds"],
+  ["Laatha Batney","Straw rope making. 2 players per team, longest rope wins"],
+  ["Chungi","Girls’ competition. Longest continuous juggling wins"],
+  ["City Bomb Blast","Girls’ musical game. Last remaining player wins"],
+  ["Toal","Marbles. Up to 10 qualify, most hits wins"],
+  ["Khoppi","Coin game. Maximum 10 players, 3–5 rounds"],
+  ["Faal Marey","Uphill race. First across the finish line wins"],
+  ["Baas Chadne","Bamboo pole climbing with safety supervisors. First to the top wins"],
+  ["Tug of War","10 players per team"]
+];
 const PHONES = ["74320 90267","95938 89591","76023 59975"];
 const $ = id => document.getElementById(id);
 
-$("glist").innerHTML = GAMES.map((g,i)=>`<label><input type="checkbox" name="games" id="game-${i}" value="${g}">${g}</label>`).join("");
+$("glist").innerHTML = GAMES.map(([g,n],i)=>`<label><input type="checkbox" name="games" id="game-${i}" value="${g}"><span><b>${g}</b><small>${n}</small></span></label>`).join("");
 
 // Countdown by the calendar date in Sikkim (UTC+5:30)
 const day = Math.floor((Date.now()+19800000)/86400000), left = Date.UTC(2027,0,6)/86400000-day;

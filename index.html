@@ -49,13 +49,13 @@ header .bar{max-width:1240px;margin:auto;padding:8px clamp(18px,4vw,40px);displa
 <style>
 .hero{background:var(--gold);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}
 .hero .t{padding:clamp(32px,5vw,72px) clamp(18px,4vw,56px) clamp(32px,5vw,72px) max(clamp(18px,4vw,40px),calc((100vw - 1160px)/2));display:flex;flex-direction:column;justify-content:center;gap:20px}
-.hero img{height:100%;min-height:560px;max-height:760px;object-position:70% 50%}
+.hero img{height:100%;min-height:600px;max-height:800px;object-position:50% 12%}
 .hero .when{font:700 22px/1.25 "Baloo 2",sans-serif}
 .facts{background:var(--ink);color:#fff}
 .facts dl{max-width:1240px;margin:auto;padding:24px clamp(18px,4vw,40px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:20px 32px;align-items:center}
 .facts dt{font-size:15px;color:#d8cbf2}.facts dd{margin:0;font:700 22px/1.2 "Baloo 2",sans-serif}
 .facts dd#count{color:var(--gold)}.facts .btn{border-color:#fff;color:#fff}.facts .btn:hover{background:#fff;color:var(--ink)}
-@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.hero img{order:-1;min-height:0;height:38vh}.facts dl{grid-template-columns:repeat(2,minmax(0,1fr))}.facts .cal{grid-column:1/-1}.facts .cal .btn{width:100%}.facts .v{order:3;grid-column:1/-1}.facts .cal{order:4}}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.hero img{order:-1;min-height:0;height:min(58vh,120vw)}.facts dl{grid-template-columns:repeat(2,minmax(0,1fr))}.facts .cal{grid-column:1/-1}.facts .cal .btn{width:100%}.facts .v{order:3;grid-column:1/-1}.facts .cal{order:4}}
 </style>
 <section class="hero">
 <div class="t">
@@ -64,7 +64,7 @@ header .bar{max-width:1240px;margin:auto;padding:8px clamp(18px,4vw,40px);displa
 <p>Celebrate harvest, culture and community at Sikkim’s first-ever Brum Dai Festival.</p>
 <div class="row"><a class="btn go" href="#register">Join the games</a><a class="btn" href="#visit">Plan your visit</a></div>
 </div>
-<img src="img/valley.webp" alt="Illustration of golden paddy terraces and wooden houses below snow peaks at sunrise">
+<img src="img/cover.webp" srcset="img/cover-small.webp 1000w, img/cover.webp 1700w" sizes="(max-width:860px) 100vw, 55vw" width="1700" height="2185" fetchpriority="high" alt="Terraced paddy fields and a winding village road seen from above. Photo by Manoj Sampang Photography">
 </section>
 <div class="facts"><dl>
 <div><dt>Dates</dt><dd>6–7 January 2027</dd></div>

@@ -22,7 +22,10 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
-<link rel="apple-touch-icon" href="/favicon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#2a1458">
+<meta name="apple-mobile-web-app-title" content="Brum Dai">
+<link rel="apple-touch-icon" href="/img/app/apple-180.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://brumdaifestival.com/#website","name":"Brum Dai Festival","alternateName":["Brum Dai Festival 2027","ब्रुम दाँई महोत्सव"],"url":"https://brumdaifestival.com/"},{"@type":"Festival","sameAs":["https://www.instagram.com/brumdaifestival","https://www.facebook.com/brum.dai.festival/"],"@id":"https://brumdaifestival.com/#event","name":"Brum Dai Festival 2027","alternateName":"ब्रुम दाँई महोत्सव","description":"Sikkim’s first-ever Brum Dai Festival: a two-day celebration of harvest, culture and community with live Dai, traditional village games, folk music and dance, and local food.","startDate":"2027-01-06","endDate":"2027-01-07","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","url":"https://brumdaifestival.com/","image":["https://brumdaifestival.com/share-2.jpg","https://brumdaifestival.com/img/cover-2.webp"],"location":{"@type":"Place","name":"Brum Tar, Neya","address":{"@type":"PostalAddress","streetAddress":"Brum Tar, Neya, 15-Rangang-Yangang","addressLocality":"Yangang","addressRegion":"Sikkim","addressCountry":"IN"}},"organizer":{"@type":"Organization","name":"Surya Jyoti Samaj, Brum","url":"https://brumdaifestival.com/"}}]}</script>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Mukta:wght@400;600;700&display=swap">
@@ -60,7 +63,7 @@ header .bar{max-width:1240px;margin:auto;padding:8px clamp(18px,4vw,40px);displa
 <header><div class="bar">
 <a class="brand" href="#home"><img src="img/logo.webp" alt="">Brum Dai Festival</a>
 <button class="btn" id="mbtn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
-<nav id="menu"><a href="#story">Our story</a><a href="#experience">Experience</a><a href="#food">Food</a><a href="#visit">Plan your visit</a><a href="#contact">Contact</a><a class="btn go" href="#register">Join the games</a></nav>
+<nav id="menu"><a href="#story">Our story</a><a href="#experience">Experience</a><a href="#food">Food</a><a href="#visit">Plan your visit</a><a href="#contact">Contact</a><a href="#app" id="appnav">Get the app</a><a class="btn go" href="#register">Join the games</a></nav>
 </div></header>
 
 <main id="home">
@@ -409,6 +412,20 @@ footer img{width:110px;height:110px;border-radius:50%}footer b{font:800 26px/1.1
 <div class="faq">
 <div><h3>What should I bring?</h3><p>Comfortable footwear for a rural setting, warm layers for January, a reusable water bottle and your enthusiasm for local culture.</p></div>
 </div></div></section>
+
+<style>
+.app{background:var(--gold)}.app .in{display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px 36px;align-items:center;padding-block:clamp(44px,6vw,72px)}
+.app img{width:132px;height:132px}.app .tx{display:grid;gap:14px;justify-items:start}.app ul{margin:0;padding:0;list-style:none;display:grid;gap:6px}
+.app .ok{font-weight:700}@media(display-mode:standalone){.app{display:none}}@media(max-width:640px){.app .in{grid-template-columns:minmax(0,1fr)}.app img{width:96px;height:96px}}
+</style>
+<section class="app" id="app"><div class="in"><img loading="lazy" src="img/app/icon-192.png" width="192" height="192" alt=""><div class="tx">
+<h2>Keep the festival on your phone</h2>
+<p>Add the free festival app to your home screen. Directions, food, game rules and phone numbers still open when there is no signal.</p>
+<button class="btn go" id="install" type="button" hidden>Install the app</button>
+<ul id="how"><li data-os="ios"><b>iPhone:</b> in Safari, tap Share, then Add to Home Screen.</li><li data-os="android"><b>Android:</b> in Chrome, tap the three dots, then Add to Home screen or Install app.</li></ul>
+<p class="ok" id="installed" role="status" hidden>Installed. Look for Brum Dai on your home screen.</p>
+</div></div></section>
+
 <style>
 .contact{background:var(--green);color:#fff}.contact .in{display:grid;gap:28px}.contact .insta{border-color:#fff;color:#fff}.contact .insta:hover{background:#fff;color:var(--ink)}
 .langs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 40px}.langs h3{color:var(--gold);margin-bottom:4px}
@@ -550,4 +567,15 @@ $("copy").onclick = async () => {
 };
 }
 </script>
+<script>
+(()=>{const g=i=>document.getElementById(i),b=g("install"),how=g("how");let ask;
+const ua=navigator.userAgent,os=/iPhone|iPad|iPod/.test(ua)?"ios":/Android/.test(ua)?"android":"";
+if(os)for(const li of how.children)li.hidden=li.dataset.os!==os;
+if(matchMedia("(display-mode:standalone)").matches||navigator.standalone){g("app").hidden=true;g("app").style.display="none";g("appnav").hidden=true;g("appnav").style.display="none"}
+addEventListener("beforeinstallprompt",e=>{e.preventDefault();ask=e;b.hidden=false;how.hidden=true});
+b.onclick=async()=>{if(!ask)return;const p=ask;ask=null;p.prompt();const c=await p.userChoice;b.hidden=true;if(c.outcome!=="accepted")how.hidden=false};
+addEventListener("appinstalled",()=>{b.hidden=true;how.hidden=true;g("installed").hidden=false});
+})();
+</script>
+<script>if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("/sw.js").catch(()=>{}));</script>
 </body></html>
